@@ -8,6 +8,16 @@ PGGB builds a pangenome variation graph from a collection of genome sequences.
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**PGGB 0.7.4** reports build `v0.7.4-0-ge25486b`. This Linux amd64 release includes a small HLA example. Select `pggb` after the launcher for the main program or choose a companion by name.
+
+- **Partitioning and graph construction** include `partition-before-pggb`, `wfmash`, `seqwish`, `smoothxg`, `gfaffix` and `odgi`.
+- **Variant and file tools** include `vg`, `vcfbub`, `vcfwave`, `bcftools`, `samtools`, `bgzip`, `tabix`, `bedtools` and `rtg`.
+- **Sequence and report tools** include `nucmer`, `mummer`, `fastix`, `pafplot` and `multiqc`.
+
+Supply your own project references. The runtime does not fetch them.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
